@@ -1,1 +1,1 @@
-The Shadytel Coordinated Dialing Plan Directory is intended to coordinate various subnetworks' dial-plans.
+The Shadytel Coordinated Dialing Plan Directory is intended to coordinate various dial networks' dial-plans.
