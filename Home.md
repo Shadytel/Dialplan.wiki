@@ -6,5 +6,5 @@ We should probably organize some sub-pages here eventually, but for now....
 | - | - | - | -
 | 563 | joe_z | JOE | 4
 | 709 | andrew | NPA 709 | 5
-| 752 | æstrid | PLaza 2 | ?
+| 752 | æstrid | PLaza 2 | 4
 | 871 | trmg | TRmg 1 | 4
