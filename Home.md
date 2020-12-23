@@ -4,8 +4,9 @@ We should probably organize some sub-pages here eventually, but for now....
 
 | Prefix | Allocatee | Mnemonic | Expected Digits | Notes
 | - | - | - | - | -
-| 222 | andrew | CAnal 2 | 5 | Followso internal dial plan
+| 222 | andrew | CAnal 2 | 4 | Follows published NPSTN dial plan
 | 563 | joe_z | JOE | 4 | 
 | 709 | andrew | NPA 709 | 4 | Follows published C*NET dial plan
 | 752 | æstrid | PLaza 2 | 4 | 
+| 867 | andrew |   | 5 | Follows internal dial plan 1-to-1
 | 871 | trmg | TRmg 1 | 4 | 
