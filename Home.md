@@ -4,6 +4,7 @@ We should probably organize some sub-pages here eventually, but for now....
 
 | Prefix | Allocatee | Mnemonic | Expected Digits | Notes
 | - | - | - | - | -
+| 1XX | reserved | | | joe_z propose to reserve range for NANP compatibility
 | 222 | andrew | CAnal 2 | 4 | Follows published NPSTN dial plan
 | 563 | joe_z | JOE | 4 | 
 | 709 | andrew | NPA 709 | 4 | Follows published C*NET dial plan
