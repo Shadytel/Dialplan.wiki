@@ -2,6 +2,8 @@ The Shadytel Coordinated Dialing Plan Directory is intended to coordinate variou
 
 We should probably organize some sub-pages here eventually, but for now....
 
+For some degree of compatibility with NANP, 4 digits after the prefix would be nice, but not strictly necessary if hardware or existing dialplans are not flexible to that.
+
 | Prefix | Allocatee | Mnemonic | Expected Digits | Notes
 | - | - | - | - | -
 | 1XX | reserved | | | joe_z propose to reserve range for NANP compatibility
