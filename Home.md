@@ -9,6 +9,8 @@ For some degree of compatibility with NANP, 4 digits after the prefix would be n
 | 1XX | reserved | | | joe_z propose to reserve range for NANP compatibility
 | 222 | andrew | CAnal 2 | 4 | Follows published NPSTN dial plan
 | 357 | doppler | DoppLeR | 4 |
+| 415 | gewt | | |
+| 428 | appledash | HAT | 4 |
 | 563 | joe_z | JOE | 4 | 
 | 709 | andrew | NPA 709 | 4 | Follows published C*NET dial plan
 | 752 | æstrid | PLaza 2 | 4 | 
