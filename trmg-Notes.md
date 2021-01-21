@@ -2,6 +2,8 @@ This is an always evolving setup and is far from perfect.  I will update my note
 
 ## Asterisk
 
+_TODOs: Add anti-trombone check._
+
 ```
 [ib-iax-scdp]
   ; Initial context to flag call as a SCDP call
