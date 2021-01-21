@@ -6,6 +6,7 @@ For some degree of compatibility with NANP, 4 digits after the prefix would be n
 
 | Prefix | Allocatee | Mnemonic | Expected Digits | Notes
 | - | - | - | - | -
+| 0XX | reserved | | | trmg propose to reserve range for NANP compatibility
 | 1XX | reserved | | | joe_z propose to reserve range for NANP compatibility
 | 222 | andrew | CAnal 2 | 4 | Follows published NPSTN dial plan
 | 357 | doppler | DoppLeR | 4 |
