@@ -19,7 +19,7 @@ same  => n,Gosub(scdp,1222${EXTEN},1(private))
 same  => n,Hangup
 ```
 
-The scdp context includes various other contexts that correspond to specific outgoing trunks and local numbers. Those contexts perform the necessary digit conversion, for example to 4 digits for local, 7 digits for calls placed through trmg, or 3 digits for calls placed to doppler. There is also a catchall for SCDP destinations not covered by other matches to be sent through trmg. Due to the current trunking arrangement, this has a low risk of creating a routing loop (unless tromboning occurs).
+The scdp context includes various other contexts that correspond to specific outgoing trunks and local numbers. Those contexts perform the necessary digit conversion, for example to 4 digits for local, 7 digits for calls placed through trmg, or 3 digits for calls placed to doppler. There is also a catchall for SCDP destinations not covered by other matches to be sent through trmg. Due to the current trunking arrangement, this has a low risk of creating a routing loop (unless tromboning occurs). The catchall only matches 7 digit numbers, exceptions can be hardcoded.
 
 Additionally, a crude permissions system is implemented disallowing calls from 'public' to be placed to scdp destinations.
 
@@ -76,4 +76,8 @@ same  => n,Hangup
 # Trunks
 ## trmg - TR1 - 871
 ### IAX2
-will fill in later, bug me if you need me to do it now.
+Not much to it. For historical reasons, I register to trmg on this trunk. I send an SCDP prefix and number since trmg's equipment functions as a tandem
+
+## doppler - DoppLeR - 357
+### IAX2
+Again, for historical reasons, I register to doppler on this trunk. I send 3 digits for the moment, stripping the prefix and one digit from the number.
