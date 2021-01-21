@@ -1,0 +1,87 @@
+Here is the dialplanese for my SCDP tandem.  It is far from perfect and always evolving.  I will update this as it evolves.  Also, if you think I can do something better I am totally up for suggestions.
+
+```
+[ib-iax-scdp]
+  ; Initial context to flag call as a SCDP call
+
+  exten => _XXX.,1,Set(scdp=1)
+  same  => n,NoOp(***INBOUND SCDP CALL = ${scdp}***)
+  same  => n,Goto(ib-iax-scdp-b,${EXTEN},1)
+  same  => n,Hangup()
+
+[ib-iax-scdp-b]
+  ; This inbound context is for the Shadytel Coordinated Dialing Plan
+
+  include => ob-iax-scdp-tandem
+
+  ; This is for temporary "legacy" supported dialing
+  include => internal
+
+  ; My local prefix(es)
+  exten => _871XXXX,1,Progress()
+  same  => n,Goto(internal,${EXTEN:3},1)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+
+[ob-iax-scdp-tandem]
+  ; This outbound context is for the Shadytel Coordinated Dialing Plan
+
+  ; gewt
+  exten => _415XXXX,1,Progress()
+  same  => n,Dial(DAHDI/G0/1222${EXTEN},,g)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+
+  ; joe_z
+  exten => _563XXXX,1,Progress()
+  same  => n,Dial(IAX2/trmg-joe_z/${EXTEN},,g)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+
+  ; doppler through joe_z
+  exten => _357XXXX,1,Progress()
+  same  => n,Dial(IAX2/trmg-joe_z/${EXTEN},,g)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+
+  ; andrew867 - not yet finalized /w him
+  exten => _222XXXX,1,Progress()
+  same  => n,Dial(IAX2/trmg-to-andrew-trunk/${EXTEN:3},,g)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+  exten => _709XXXX,1,Progress()
+  same  => n,Dial(IAX2/trmg-to-andrew-trunk/${EXTEN:3},,g)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+  exten => _867XXXXX,1,Progress()
+  same  => n,Dial(IAX2/trmg-to-andrew-trunk/${EXTEN:3},,g)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+
+  ; Catchall is handled by internal dialplanese
+
+[ob-iax-scdp-internal]
+  ; This outbound context is for local Shadytel Coordinated Dialing Plan translations
+
+  exten => _1222XXXXXXX!,1,Set(CALLERID(name)=TRMG A)
+  same  => n,Set(CALLERID(num)=871${EXTEN})
+  same  => n,Goto(ob-iax-scdp-tandem,${EXTEN:4},1)
+  same  => n,Hangup()
+
+[scdp-rls-handler]
+
+  exten => s,1,Set(cc=${HANGUPCAUSE})
+  same  => n,NoOp(***RLS CAUSE: ${cc}***)
+  same  => n,ExecIf($[${cc} = 16]?Goto(normalclearing))
+  same  => n,ExecIf($[${cc} = 34]?Goto(nocircuit))
+  same  => n(catchall),Playback(/var/lib/asterisk/sounds/intercepts/scdp_unknown,noanswer)
+  same  => n,Wait(1)
+  same  => n,Playback(/var/lib/asterisk/sounds/intercepts/scdp_unknown,noanswer)
+  same  => n,Hangup()
+  same  => n(normalclearing),Playback(thank-you-for-calling,noanswer,noanswer)
+  same  => n,Hangup()
+  same  => n(nocircuit),Playback(/var/lib/asterisk/sounds/intercepts/scdp_cbcad,noanswer)
+  same  => n,Wait(1)
+  same  => n,Playback(/var/lib/asterisk/sounds/intercepts/scdp_cbcad,noanswer)
+  same  => n,Hangup()
+```
