@@ -10,6 +10,8 @@ _TODOs: Add anti-trombone check._
 
   exten => _XXX.,1,Set(scdp=1)
   same  => n,NoOp(***INBOUND SCDP CALL = ${scdp}***)
+  same  => n,NoOp(***CALLING PARTY:${CALLERID(num)}***)
+  same  => n,NoOp( ***CALLED PARTY:${EXTEN}***)
   same  => n,Goto(ib-iax-scdp-b,${EXTEN},1)
   same  => n,Hangup()
 
@@ -48,7 +50,7 @@ _TODOs: Add anti-trombone check._
   same  => n,GoTo(scdp-rls-handler,s,1)
   same  => n,Hangup()
 
-  ; andrew867 - not yet finalized /w him
+  ; andrew867
   exten => _222XXXX,1,Progress()
   same  => n,Dial(IAX2/trmg-to-andrew-trunk/${EXTEN:3},,g)
   same  => n,GoTo(scdp-rls-handler,s,1)
@@ -62,31 +64,51 @@ _TODOs: Add anti-trombone check._
   same  => n,GoTo(scdp-rls-handler,s,1)
   same  => n,Hangup()
 
+  ; My local prefix(es) - TODO: ADD ANTI-TROMBONING CHECK
+  ; This is for testing purposes so I can dial myself
+  exten => _871XXXX,1,Progress()
+  same  => n,Set(CALLERID(num)=222${CALLERID(num)})
+  same  => n,Goto(internal,${EXTEN:3},1)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+
   ; Catchall is handled by internal dialplanese
 
 [ob-iax-scdp-internal]
   ; This outbound context is for local Shadytel Coordinated Dialing Plan translations
 
   exten => _1222XXXXXXX!,1,Set(CALLERID(name)=TRMG A)
-  same  => n,Set(CALLERID(num)=871${EXTEN})
+  same  => n,Set(CALLERID(num)=871${CALLERID(num)})
   same  => n,Goto(ob-iax-scdp-tandem,${EXTEN:4},1)
   same  => n,Hangup()
 
+
 [scdp-rls-handler]
 
+  ; Building this as different cause codes surface.
   exten => s,1,Set(cc=${HANGUPCAUSE})
   same  => n,NoOp(***RLS CAUSE: ${cc}***)
+  same  => n,ExecIf($[${cc} = 0]?Goto(nis))
   same  => n,ExecIf($[${cc} = 16]?Goto(normalclearing))
+  same  => n,ExecIf($[${cc} = 17]?Goto(busy))
   same  => n,ExecIf($[${cc} = 34]?Goto(nocircuit))
-  same  => n(catchall),Playback(/var/lib/asterisk/sounds/intercepts/scdp_unknown,noanswer)
-  same  => n,Wait(1)
-  same  => n,Playback(/var/lib/asterisk/sounds/intercepts/scdp_unknown,noanswer)
+  same  => n,ExecIf($[${cc} = 88]?Goto(nis))
+  same  => n,ExecIf($[${cc} = 100]?Goto(nis))
+  same  => n(catchall),Playback(/var/lib/asterisk/sounds/intercepts/scdp_facility_trouble,noanswer)
+  same  => n,SayNumber(${cc})
+  same  => n,Playback(silence/1&/var/lib/asterisk/sounds/intercepts/scdp_facility_trouble,noanswer)
+  same  => n,SayNumber(${cc})
   same  => n,Hangup()
-  same  => n(normalclearing),Playback(thank-you-for-calling,noanswer,noanswer)
+  same  => n(normalclearing),Playback(silence/1&/var/lib/asterisk/sounds/intercepts/dialing_w_shadytel,noanswer)
   same  => n,Hangup()
+  same  => n(busy),Busy()
   same  => n(nocircuit),Playback(/var/lib/asterisk/sounds/intercepts/scdp_cbcad,noanswer)
-  same  => n,Wait(1)
-  same  => n,Playback(/var/lib/asterisk/sounds/intercepts/scdp_cbcad,noanswer)
+  same  => n,Playback(silence/1&/var/lib/asterisk/sounds/intercepts/scdp_cbcad,noanswer)
+  same  => n,Hangup()
+  same  => n(nis),Playback(/var/lib/asterisk/sounds/intercepts/scdp_nis,noanswer)
+  same  => n,SayNumber(${cc})
+  same  => n,Playback(silence/1&/var/lib/asterisk/sounds/intercepts/scdp_nis,noanswer)
+  same  => n,SayNumber(${cc})
   same  => n,Hangup()
 ```
 ## Cisco
