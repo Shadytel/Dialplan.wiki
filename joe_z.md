@@ -1,6 +1,7 @@
 # Switches
 ## Asterisk
 todo: anti-tromboning. For now, just don't create a loop on accident. just Don't Do It.
+todo: outgoing calling party number should be set to match SCDP
 
 Each trunk directs in to it's appropriate inbound context. SCDP trunks get 1 (222) appended automatically which denotes an SCDP number on my system. 222 is an unused NPA in NANP. The number is then sent to the scdp context for further decoding.
 
