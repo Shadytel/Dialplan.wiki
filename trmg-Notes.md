@@ -1,6 +1,6 @@
-## Asterisk
+This is an always evolving setup and is far from perfect.  I will update my notes here as I modify things.  Also, if you think I can do something better, please let me know! 
 
-Here is the dialplanese for my SCDP Asterisk tandem.  It is far from perfect and always evolving.  I will update this as it evolves.  Also, if you think I can do something better I am totally up for suggestions.
+## Asterisk
 
 ```
 [ib-iax-scdp]
