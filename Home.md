@@ -11,7 +11,7 @@ For some degree of compatibility with NANP, 4 digits after the prefix would be n
 | 222 | andrew | CAnal 2 | 4 | Follows published NPSTN dial plan
 | 357 | doppler | DoppLeR | 4 |
 | 415 | gewt | NPA 415 | 4 |
-| 428 | appledash | HAT | 4 |
+| 428 | [appledash](https://github.com/Shadytel/Dialplan/wiki/AppleDash-Notes) | HAT | 4 |
 | 563 | [joe_z](https://github.com/Shadytel/Dialplan/wiki/joe_z) | JOE | 4 | 
 | 709 | andrew | NPA 709 | 4 | Follows published C*NET dial plan
 | 752 | æstrid | PLaza 2 | 4 | 
