@@ -4,14 +4,14 @@ This is an always evolving setup and is far from perfect.  I will update my note
 
 Here are some numbers you can dial to test the ability for calls to complete to my network.  You are also welcome to call me (871-5111) if it's a sane time of day (Pacific Time).
 
-*871-0020 - Fake milliwatt via Asterisk
-*871-0023 - Businessfunk
-*871-0024 - Terrible MOH
-*871-3000 - "Phonestuffs" IVR
-*871-4264 - 4ANI, will read back the calling party number as received by me
-*871-5990 - Test announcement from the BCM50.
-*871-6299 - Test announcement from the "media gateway" ISR 2851
-*871-6990 - Test announcement from the "tandem" ISR 2851
+* 871-0020 - Fake milliwatt via Asterisk
+* 871-0023 - Businessfunk
+* 871-0024 - Terrible MOH
+* 871-3000 - "Phonestuffs" IVR
+* 871-4264 - 4ANI, will read back the calling party number as received by me
+* 871-5990 - Test announcement from the BCM50.
+* 871-6299 - Test announcement from the "media gateway" ISR 2851
+* 871-6990 - Test announcement from the "tandem" ISR 2851
 
 ## Asterisk Notes
 
