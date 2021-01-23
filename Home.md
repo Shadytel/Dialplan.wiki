@@ -16,4 +16,4 @@ For some degree of compatibility with NANP, 4 digits after the prefix would be n
 | 709 | andrew | NPA 709 | 4 | Follows published C*NET dial plan
 | 752 | æstrid | PLaza 2 | 4 | 
 | 867 | andrew |   | 5 | Follows internal dial plan 1-to-1
-| 871 | trmg | TRmg 1 | 4 | 
+| 871 | [trmg](https://github.com/Shadytel/Dialplan/wiki/trmg-Notes) | TRmg 1 | 4 | 
