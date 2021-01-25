@@ -10,6 +10,7 @@ Here are some numbers you can dial to test the ability for calls to complete to 
 * 871-3000 - "Phonestuffs" IVR
 * 871-4264 - 4ANI, will read back the calling party number as received by me
 * 871-5990 - Test announcement from the BCM50.
+* 871-6200 - Sensaphone 400 behind the rack 'o gear at VoFR Communications DBA TRMGTel.
 * 871-6299 - Test announcement from the "media gateway" ISR 2851
 * 871-6990 - Test announcement from the "tandem" ISR 2851
 
