@@ -1,5 +1,5 @@
 # Switches
-## Asterisk
+## Asterisk - LBRDILLGAX0
 todo: anti-tromboning. For now, just don't create a loop on accident. just Don't Do It.
 
 todo: outgoing calling party number should be set to match SCDP
