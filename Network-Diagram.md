@@ -1,5 +1,5 @@
-For the moment, the preliminary diagram is located here: https://vofr.net/things/scdp_prelim.png
+The preliminary diagram is on this page. Last rendered 2020/01/26.
 
 ![](images/scdp_prelim.png)
 
-Once I learn how to GitHub, it'll be an embedded image here.
+Dia source will be put in the git repo some time.
