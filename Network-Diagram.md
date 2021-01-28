@@ -1,4 +1,4 @@
-The preliminary diagram is on this page. Last rendered 2020/01/28.
+The preliminary diagram is on this page.
 
 ![](images/scdp_prelim.png)
 
