@@ -4,15 +4,15 @@ We should probably organize some sub-pages here eventually, but for now....
 
 For some degree of compatibility with NANP, 4 digits after the prefix would be nice, but not strictly necessary if hardware or existing dialplans are not flexible to that.
 
-| Prefix | Allocatee | Mnemonic | Expected Digits | Notes
-| - | - | - | - | -
+| Prefix | Allocatee | Mnemonic | Expected Digits | Notes | test number
+| - | - | - | - | - | -
 | 0XX | reserved | | | trmg propose to reserve range for NANP compatibility
 | 1XX | reserved | | | joe_z propose to reserve range for NANP compatibility
 | 222 | andrew | CAnal 2 | 4 | Follows published NPSTN dial plan
 | 357 | doppler | DoppLeR | 4 |
 | 415 | gewt | NPA 415 | 4 |
 | 428 | [appledash](https://github.com/Shadytel/Dialplan/wiki/AppleDash-Notes) | HAT | 4 |
-| 563 | [joe_z](https://github.com/Shadytel/Dialplan/wiki/joe_z) | JOE | 4 |
+| 563 | [joe_z](https://github.com/Shadytel/Dialplan/wiki/joe_z) | JOE | 4 | 563-8000 (mW)
 | 696 | techfury90 | OWO for OwOTel | 4 |
 | 709 | andrew | NPA 709 | 4 | Follows published C*NET dial plan
 | 752 | æstrid | PLaza 2 | 4 | 
