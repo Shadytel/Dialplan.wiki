@@ -1,5 +1,3 @@
-The preliminary diagram is on this page.
-
 This diagram will include elements that face the larger network only. More specific diagrams of internal networks can be uploaded on other pages.
 
 ![](images/scdp_prelim.png)
