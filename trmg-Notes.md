@@ -35,7 +35,7 @@ _TODOs: Add anti-trombone check._
   include => ob-iax-scdp-tandem
 
   ; This is for temporary "legacy" supported dialing
-  include => internal
+  ;include => internal
 
   ; My local prefix(es)
   exten => _871XXXX,1,Progress()
@@ -52,6 +52,12 @@ _TODOs: Add anti-trombone check._
   same  => n,GoTo(scdp-rls-handler,s,1)
   same  => n,Hangup()
 
+  ; techfury90 - via gewt
+  exten => _696XXXX,1,Progress()
+  same  => n,Dial(DAHDI/G0/1222${EXTEN},,g)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+
   ; joe_z
   exten => _563XXXX,1,Progress()
   same  => n,Dial(IAX2/trmg-joe_z/${EXTEN},,g)
@@ -61,6 +67,12 @@ _TODOs: Add anti-trombone check._
   ; doppler through joe_z
   exten => _357XXXX,1,Progress()
   same  => n,Dial(IAX2/trmg-joe_z/${EXTEN},,g)
+  same  => n,GoTo(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+
+  ; appledash
+  exten => _428XXXX,1,Progress()
+  same  => n,Dial(IAX2/trmg-appledash/${EXTEN},,g)
   same  => n,GoTo(scdp-rls-handler,s,1)
   same  => n,Hangup()
 
@@ -86,7 +98,10 @@ _TODOs: Add anti-trombone check._
   same  => n,GoTo(scdp-rls-handler,s,1)
   same  => n,Hangup()
 
-  ; Catchall is handled by internal dialplanese
+  ; Catchall
+  exten => e,1,Goto(scdp-rls-handler,s,1)
+  same  => n,Hangup()
+
 
 [ob-iax-scdp-internal]
   ; This outbound context is for local Shadytel Coordinated Dialing Plan translations
