@@ -17,5 +17,5 @@ For some degree of compatibility with NANP, 4 digits after the prefix would be n
 | 696 | techfury90 | OWO for OwOTel | 4 |
 | 709 | andrew | NPA 709 | 4 | Follows published C*NET dial plan | 709-2901 (CS1000 milliwatt/silent) 
 | 752 | æstrid | PLaza 2 | 4 | 
-| 867 | andrew |   | 5 | Follows internal dial plan 1-to-1
+| 867 | andrew |   | 4 | Follows 709
 | 871 | [trmg](https://github.com/Shadytel/Dialplan/wiki/trmg-Notes) | TRmg 1 | 4 | | 871-5990
