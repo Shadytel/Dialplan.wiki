@@ -9,13 +9,13 @@ For some degree of compatibility with NANP, 4 digits after the prefix would be n
 | 0XX | reserved | | | reserved for NANP compatibility
 | 1XX | reserved | | | reserved for NANP compatibility
 | N11 | reserved | | | reserved for NANP compatibility
-| 222 | andrew | CAnal 2 | 4 | Follows published NPSTN dial plan | 222-2901 (CS1000 milliwatt/silent)
+| 222 | andrew | CAnal 2 | 4 | See notes page | 222-2901
 | 357 | doppler | DoppLeR | 4 |
 | 415 | gewt | NPA 415 | 4 | | 415-0515
 | 428 | [appledash](https://github.com/Shadytel/Dialplan/wiki/AppleDash-Notes) | HAT | 4 |
 | 563 | [joe_z](https://github.com/Shadytel/Dialplan/wiki/joe_z) | JOE | 4 | | 563-8000 (~1kHz)
 | 696 | techfury90 | OWO for OwOTel | 4 |
-| 709 | andrew | NPA 709 | 4 | Follows published C*NET dial plan | 709-2901 (CS1000 milliwatt/silent) 
+| 709 | andrew | NPA 709 | 4 | See notes page | 709-2901 
 | 752 | æstrid | PLaza 2 | 4 | 
-| 867 | andrew |   | 4 | Follows 709
+| 867 | andrew |  | 5 | 867-89901
 | 871 | [trmg](https://github.com/Shadytel/Dialplan/wiki/trmg-Notes) | TRmg 1 | 4 | | 871-5990
