@@ -1,5 +1,5 @@
 # Switches
-![](images/joe_z-scdp_network_map.svg)
+![](images/joe_z-scdp_diagram.svg)
 [dia file](diagrams/joe_z-scdp_diagram.dia)
 ## Asterisk - LBRDILLGAX0
 todo: anti-tromboning. For now, just don't create a loop on accident. just Don't Do It.
