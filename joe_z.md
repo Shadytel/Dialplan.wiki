@@ -23,7 +23,7 @@ same  => n,Gosub(scdp,1222${EXTEN},1(private))
 same  => n,Hangup
 ```
 
-The scdp context includes various other contexts that correspond to specific outgoing trunks and local numbers. Those contexts perform the necessary digit conversion, for example to 4 digits for local, 7 digits for calls placed through trmg, or 4 digits for calls placed to doppler. There is also a catchall for SCDP destinations not covered by other matches to be sent through trmg. Due to the current trunking arrangement, this has a low risk of creating a routing loop (unless tromboning occurs). The catchall only matches 7 digit numbers, exceptions can be hardcoded.
+The scdp context includes various other contexts that correspond to specific outgoing trunks and local numbers. Those contexts perform the necessary digit conversion, for example to 4 digits for local, 7 digits for calls placed through trmg, or 4 digits for calls placed to doppler.
 
 Additionally, a crude permissions system is implemented disallowing calls from 'public' to be placed to scdp destinations.
 
@@ -44,7 +44,73 @@ same  => n,Hangup
 [trmg-scdp]
 ; numbers that route to or through trmg
 
+; Andrew
+exten => _1222222XXXX,1,Goto(${ARG1})
+same  => n(public),Progress
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Hangup()
+same  => n(private),Noop
+same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
+same  => n,Hangup
+
+; gewt
+; GewtTandem
+exten => _1222415XXXX,1,Goto(${ARG1})
+same  => n(public),Progress
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Hangup()
+same  => n(private),Noop
+same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
+same  => n,Hangup
+
+; appledash
+; DashTel
+; 428 == HAT
+exten => _1222428XXXX,1,Goto(${ARG1})
+same  => n(public),Progress
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Hangup()
+same  => n(private),Noop
+same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
+same  => n,Hangup
+
+; techfury90
+; OwOTel
+exten => _1222696XXXX,1,Goto(${ARG1})
+same  => n(public),Progress
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Hangup()
+same  => n(private),Noop
+same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
+same  => n,Hangup
+
+; Andrew
+exten => _1222709XXXX,1,Goto(${ARG1})
+same  => n(public),Progress
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Hangup()
+same  => n(private),Noop
+same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
+same  => n,Hangup
+
+; Andrew
+exten => _1222867XXXXX,1,Goto(${ARG1})
+same  => n(public),Progress
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Hangup()
+same  => n(private),Noop
+same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
+same  => n,Hangup
+
 ; local to trmg
+; TRMGtel
+; VOFR
 exten => _1222871XXXX,1,Goto(${ARG1})
 same  => n(public),Progress
 same  => n,Playback(custom/68000-cbrfca,noanswer)
@@ -54,15 +120,16 @@ same  => n(private),Noop
 same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
 same  => n,Hangup
 
+
 ; catchall for scdp numbers that trmg can maybe route
-exten => _1222XXXXXXX,1,Goto(${ARG1})
-same  => n(public),Progress
-same  => n,Playback(custom/68000-cbrfca,noanswer)
-same  => n,Playback(custom/68000-cbrfca,noanswer)
-same  => n,Hangup()
-same  => n(private),Noop
-same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
-same  => n,Hangup
+;exten => _1222XXXXXXX,1,Goto(${ARG1})
+;same  => n(public),Progress
+;same  => n,Playback(custom/68000-cbrfca,noanswer)
+;same  => n,Playback(custom/68000-cbrfca,noanswer)
+;same  => n,Hangup()
+;same  => n(private),Noop
+;same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
+;same  => n,Hangup
 
 [doppler-scdp]
 ; numbers that route to doppler
