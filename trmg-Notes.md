@@ -2,6 +2,8 @@ This is an always evolving setup and is far from perfect.  I will update my note
 
 ![](images/trmg_scdp_diagram.png)
 
+[Dia file](diagrams/trmg_scdp_diagram.dia)
+
 ## Test Numbers
 
 Here are some numbers you can dial to test the ability for calls to complete to my network.  You are also welcome to call me (871-5111) if it's a sane time of day (Pacific Time).
