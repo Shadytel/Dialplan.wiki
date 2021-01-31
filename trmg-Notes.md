@@ -1,4 +1,6 @@
-This is an always evolving setup and is far from perfect.  I will update my notes here as I modify things.  Also, if you think I can do something better, please let me know! 
+This is an always evolving setup and is far from perfect.  I will update my notes here as I modify things.  Also, if you think I can do something better, please let me know!
+
+![](images/trmg_scdp_diagram.png)
 
 ## Test Numbers
 
