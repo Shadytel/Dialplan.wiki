@@ -147,7 +147,9 @@ same  => n,Hangup
 # Trunks
 ## trmg - TR1 - 871
 ### IAX2
-Not much to it. For historical reasons, I register to trmg on this trunk. I send an SCDP prefix and number since trmg's equipment functions as a tandem
+Not much to it. For historical reasons, I register to trmg on this trunk. I send an SCDP prefix and number since trmg's equipment functions as a tandem.
+
+I route almost all SCDP calls over this trunk. The obvious exceptions are calls to my own prefix (563) as well as calls to doppler (357).
 
 ## doppler - DoppLeR - 357
 ### IAX2
