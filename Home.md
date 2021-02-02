@@ -19,3 +19,4 @@ For some degree of compatibility with NANP, 4 digits after the prefix would be n
 | 752 | æstrid | PLaza 2 | 4 | 
 | 867 | [andrew](https://github.com/Shadytel/Dialplan/wiki/andrew-Notes) |   | 5 | See notes page | 867-89901
 | 871 | [trmg](https://github.com/Shadytel/Dialplan/wiki/trmg-Notes) | TRmg 1 | 4 | | 871-5990
+| 988 | reserved | | | reserved for NANP compatibility
