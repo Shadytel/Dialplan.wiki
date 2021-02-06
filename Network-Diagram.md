@@ -24,13 +24,13 @@ Network switching devices have been labeled with letters and trunks labeled with
 | 2     | LBRDILLGAX0 | joe_z             | (E)         | doppler
 | 3     | ESCLCAX0DS0 | trmg              | ESCLCAX001T | trmg
 | 4     | ESCLCAX0DS0 | trmg              | OKVLONXH01T | appledash
-| 5     | ESCLCAX0DS0 | trmg              | (F)         | andrew
+| 5     | ESCLCAX0DS0 | trmg              | STJHNFX0DS0 | andrew
 | 6     | ESCLCAX0DS0 | trmg              | GSORGYATE1T | gewt
-| 7     | ESCLCAX001T | trmg              | (G)         | andrew
+| 7     | ESCLCAX001T | trmg              | STJHNFX001T | andrew
 | 8     | ESCLCAX001T | trmg              | GSORGYATE1T | gewt
 | 9     | ESCLCAX001T | trmg              | DRHMNCX001T | techfury90
-| 10    | (F)         | andrew            | (G)         | andrew
-| 11    | (F)         | andrew            | GSORGYATE1T | gewt
+| 10    | STJHNFX0DS0 | andrew            | STJHNFX001T | andrew
+| 11    | STJHNFX0DS0 | andrew            | GSORGYATE1T | gewt
 | 12    | GSORGYATE1T | gewt              | DRHMNCX001T | techfury90
 
 # Network Failure Mode Effects Analysis
