@@ -79,6 +79,17 @@ same  => n,Hangup
 
 ; techfury90
 ; OwOTel
+exten => _1222466XXXX,1,Goto(${ARG1})
+same  => n(public),Progress
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Playback(custom/68000-cbrfca,noanswer)
+same  => n,Hangup()
+same  => n(private),Noop
+same  => n(internal),Dial(IAX2/trmg-joe_z/${EXTEN:4},180,${IF($["${ARG1}" = "internal"]?T)})
+same  => n,Hangup
+
+; aperron
+; INads 6
 exten => _1222696XXXX,1,Goto(${ARG1})
 same  => n(public),Progress
 same  => n,Playback(custom/68000-cbrfca,noanswer)
