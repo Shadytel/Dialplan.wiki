@@ -13,8 +13,8 @@ Network switching devices have been labeled with letters and trunks labeled with
 | C      | ESCLCAX001T | trmg
 | D      | LBRDILLGAX0 | joe_z
 | E      |             | doppler
-| F      |             | andrew
-| G      |             | andrew
+| F      | STJHNFX0DS0 | andrew
+| G      | STJHNFX001T | andrew
 | H      | GSORGYATE1T | gewt
 | I      | DRHMNCX001T | techfury90
 
