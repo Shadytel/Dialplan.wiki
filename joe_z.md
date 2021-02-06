@@ -164,4 +164,4 @@ I route almost all SCDP calls over this trunk. The obvious exceptions are calls 
 
 ## doppler - DoppLeR - 357
 ### IAX2
-Again, for historical reasons, I register to doppler on this trunk. I send 3 digits for the moment, stripping the prefix and one digit from the number.
+Again, for historical reasons, I register to doppler on this trunk. I send 4 digits, stripping the prefix from the number.
