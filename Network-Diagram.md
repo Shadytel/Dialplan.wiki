@@ -19,6 +19,7 @@ Network switching devices have been labeled with letters and trunks labeled with
 | I      | DRHMNCX001T | techfury90
 
 | trunk | CLLI A      | equip. operator A | CLLI B      | equip. operator B
+| -     | -           | -                 | -           | -
 | 1     | ESCLCAX0DS0 | trmg              | LBRDILLMDS0 | joe_z
 | 2     | LBRDILLGAX0 | joe_z             | (E)         | doppler
 | 3     | ESCLCAX0DS0 | trmg              | ESCLCAX001T | trmg
